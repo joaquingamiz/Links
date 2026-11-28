@@ -19,7 +19,7 @@ test("the page preserves focus and reduced-motion support", async () => {
   assert.match(css, /prefers-reduced-motion/);
 });
 test("social icon links have accessible names", () => {
-  for (const id of ["linkedin", "github", "youtube", "instagram", "tiktok", "contact"]) {
+  for (const id of ["linkedin", "youtube", "instagram", "tiktok", "contact"]) {
     assert.match(html, new RegExp('data-link-id="' + id + '" aria-label="[^"]+"'));
   }
 });

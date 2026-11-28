@@ -229,7 +229,7 @@
     "order": 2,
     "icon": "github",
     "image": null,
-    "visible": true,
+    "visible": false,
     "featured": false,
     "label": null
   },
