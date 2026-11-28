@@ -170,14 +170,14 @@
   },
   {
     "id": "companies",
-    "name": "Speaking & Teams",
-    "description": "Training, events and technical collaborations for teams and communities.",
+    "name": "For Companies",
+    "description": "Speaking, training & collaborations",
     "url": "https://joaquingamiz.com/empresas",
     "category": "connect",
     "order": 1,
     "icon": "briefcase",
     "image": null,
-    "visible": false,
+    "visible": true,
     "featured": false,
     "label": null
   },

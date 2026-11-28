@@ -61,7 +61,7 @@ test("ordering is deterministic within each category", () => {
 });
 
 test("visible links use the compact cover categories", () => {
-  const categories = new Set(["primary", "projects", "social"]);
+  const categories = new Set(["primary", "projects", "social", "connect"]);
   for (const link of links.filter((item) => item.visible)) {
     assert.ok(categories.has(link.category), `${link.id}: ${link.category}`);
   }

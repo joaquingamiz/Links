@@ -72,6 +72,7 @@ export function renderPage(template, links) {
   const replacements = {
     "{{PRIMARY_LINK}}": primary ? `<a class="primary-link" href="${escapeHtml(primary.url)}"${externalAttributes(primary.url)} data-link-id="${escapeHtml(primary.id)}"><span class="primary-icon">${iconMarkup("jg")}</span><span class="primary-copy"><strong>${escapeHtml(primary.name)}</strong><span>${escapeHtml(primary.description)}</span></span><span class="primary-arrow" aria-hidden="true">↗</span></a>` : "",
     "{{PROJECT_LINKS}}": byCategory(links, "projects").map(renderProject).join("\n"),
+    "{{BUSINESS_LINKS}}": byCategory(links, "connect").map((link) => `<a class="business-link" href="${escapeHtml(link.url)}"${externalAttributes(link.url)} data-link-id="${escapeHtml(link.id)}"><span class="business-copy"><strong>${escapeHtml(link.name)}</strong><span>${escapeHtml(link.description)}</span></span><span class="business-arrow" aria-hidden="true">↗</span></a>`).join("\n"),
     "{{SOCIAL_LINKS}}": byCategory(links, "social").map(renderSocial).join("\n"),
     "{{YEAR}}": String(new Date().getUTCFullYear())
   };
