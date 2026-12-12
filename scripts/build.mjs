@@ -34,7 +34,7 @@ function iconMarkup(icon) {
     jg: "assets/images/jg-logo.png",
     "cyber-age-wars": "assets/icons/cyber-age-wars.svg",
     "cyberquiz-start": "assets/images/cyberquiz-logo.png",
-    "jg-labs": "assets/icons/jg-labs.svg",
+    "jg-labs": "assets/icons/jg-labs.svg?v=5d79b480b0f1",
     podcast: "assets/images/un-podcast-seguro.jpg",
     linkedin: "assets/icons/linkedin.svg",
     github: "assets/icons/github.svg",

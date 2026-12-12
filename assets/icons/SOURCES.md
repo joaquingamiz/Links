@@ -6,7 +6,7 @@ Retrieved 2026-11-16. Logos remain the property of their respective owners.
 - Cyber Age Wars: https://cyberagewars.joaquingamiz.com/icon.svg
 - CyberQuiz: https://cyberquiz-jg.vercel.app/logo.png
 - Un Podcast Seguro: original channels4_profile.jpg supplied by Joaquín Gamiz on 2026-11-21, stored unchanged at ../images/un-podcast-seguro.jpg.
-- JG Labs: https://labs.joaquingamiz.com/favicon.svg
+- JG Labs: https://labs.joaquingamiz.com/favicon.svg (refreshed 2026-12-12 from the live site).
 - LinkedIn, GitHub, YouTube, Instagram and TikTok: Simple Icons 13.0.0, https://github.com/simple-icons/simple-icons/tree/13.0.0/icons
 - Proton Mail: https://github.com/simple-icons/simple-icons/blob/develop/icons/protonmail.svg
 
